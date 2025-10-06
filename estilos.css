@@ -1,0 +1,24 @@
+#header {
+    background-color: #87cefa;
+    text-align: center;
+    padding: 30px;
+}
+
+#contenido {
+    margin-left: 22%;
+    padding: 20px;
+}
+
+#menu {
+    float: left;
+    width: 20%;
+    background-color: #f9f9f9;
+    padding: 15px;
+}
+
+#footer {
+    clear: both;
+    text-align: center;
+    padding: 15px;
+    background: #d3d3d3;
+}
